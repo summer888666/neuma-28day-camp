@@ -180,6 +180,38 @@
   .mini p{font-size:13.3px;color:var(--ink-2);line-height:1.72;margin-top:5px}
   @media (max-width:760px){ .minis{grid-template-columns:1fr} .tl-item{grid-template-columns:42px 1fr} }
 
+  /* ledger preview */
+  .showcase{display:grid;grid-template-columns:330px 1fr;gap:30px;align-items:center;background:var(--card);border:1px solid #e9ece5;border-radius:22px;padding:28px 32px;margin-top:8px}
+  .phone{width:316px;border-radius:36px;background:#1f2d24;padding:9px;box-shadow:0 24px 44px -24px rgba(31,77,51,.55);margin:0 auto}
+  .ph{background:linear-gradient(180deg,#eef6ee 0%,#fbfaf4 46%,#fdfcf8 100%);border-radius:28px;overflow:hidden;padding:18px 15px 16px}
+  .ph-date{font-size:11px;letter-spacing:.1em;color:#7d8d82}
+  .ph-hi{font-size:17px;font-weight:700;color:#1f4d33;margin:3px 0 14px}
+  .ph-hi span{font-weight:400;font-size:12px;color:#7d8d82;display:block;margin-top:3px}
+  .meals{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+  .meal{border-radius:14px;height:84px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10.5px;color:#5d7162;background:#fff;border:1.5px dashed #cfdfd3;cursor:pointer}
+  .meal.on{border:1px solid #d8e3d4;background:linear-gradient(150deg,#e9f1e3,#f7f0df);color:#3c5346}
+  .meal i{font-style:normal;font-size:21px;line-height:1}
+  .meal b{font-weight:600;font-size:10.5px;letter-spacing:.06em}
+  .meal em{font-style:normal;font-size:9.5px;color:#95a498}
+  .ph-row{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #e8ece5;border-radius:12px;padding:9px 11px;margin-top:8px;font-size:12px;color:#3c5346}
+  .ph-row .k{font-size:9.5px;color:#95a498;letter-spacing:.08em;margin-right:2px}
+  .ph-row b{font-weight:600}
+  .ph-row .more{margin-left:auto;font-size:9.5px;color:#2f7a4f;background:#eaf2ec;border-radius:20px;padding:1px 8px}
+  .moods{display:flex;gap:5px;margin-top:8px}
+  .moods span{font-size:10.5px;padding:4px 9px;border-radius:20px;background:#fff;border:1px solid #e6eae3;color:#6d7e72}
+  .moods span.sel{background:#2f7a4f;border-color:#2f7a4f;color:#fff}
+  .ph-btn{margin-top:12px;background:linear-gradient(135deg,#2f7a4f,#1f4d33);color:#fff;text-align:center;border-radius:12px;padding:10px;font-size:12.5px;font-weight:700;letter-spacing:.02em}
+  .ph-next{margin-top:9px;background:#fff;border:1px dashed #c9dccf;border-radius:12px;padding:9px 11px;font-size:10.5px;color:#5d7162;line-height:1.6}
+  .ph-next b{display:block;font-size:9.5px;letter-spacing:.12em;color:#2f7a4f;margin-bottom:2px;font-weight:700}
+  .show-text h3{font-size:19px;color:var(--green-deep);margin-bottom:10px;line-height:1.45}
+  .show-text p{font-size:14.5px;color:var(--ink-2);line-height:1.85;margin-bottom:9px}
+  .show-text p b{color:var(--ink);font-weight:600}
+  .show-points{list-style:none;margin-top:12px}
+  .show-points li{position:relative;padding-left:16px;font-size:13.8px;color:var(--ink-2);line-height:1.75;margin-bottom:6px}
+  .show-points li:before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--green)}
+  .show-points li b{color:var(--ink);font-weight:600}
+  @media (max-width:820px){ .showcase{grid-template-columns:1fr;padding:24px 22px;gap:22px} }
+
   /* footer */
   .foot{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--ink-3)}
 
@@ -318,7 +350,7 @@
       <div class="deliv">
         <div class="big">01</div>
         <h3>一条健康手账提醒</h3>
-        <p>从企微点进「我的健康手账」，<b>一页就是一天</b>。早、中、晚各有一个拍照格，加餐和饮品可以补记。</p>
+        <p>提醒发到企微，点开就是小程序里的「我的健康手账」，<b>一页就是一天</b>。早、中、晚各有一个拍照格，加餐和饮品可以补记。</p>
         <ul>
           <li><b>睡眠</b>：点选几点睡、几点起，或直接选睡了多久、醒来感觉怎样</li>
           <li><b>运动</b>：勾选散步、跑步、力量训练、拉伸，再选时长</li>
@@ -347,6 +379,44 @@
           <li>一场主题<b>直播</b>的观看入口</li>
         </ul>
         <p>电话日提前收她最想问的问题，通话后的调整由营养师整理录入，第二天在个人页看到；直播日企微私发入口，她可以提前提交自己的问题。</p>
+      </div>
+    </div>
+
+    <div class="block-title">「我的健康手账」长什么样 <small>打开小程序的第一眼</small></div>
+    <div class="showcase">
+      <div class="phone">
+        <div class="ph">
+          <div class="ph-date">12 月 18 日 · 周四</div>
+          <div class="ph-hi">今天这一页<span>早 · 午 · 晚，点一下就能记</span></div>
+
+          <div class="meals">
+            <div class="meal on"><i>🥣</i><b>早</b><em>已记录</em></div>
+            <div class="meal on"><i>🍱</i><b>午</b><em>已记录</em></div>
+            <div class="meal"><i>＋</i><b>晚</b><em>拍一下</em></div>
+          </div>
+
+          <div class="ph-row"><span class="k">睡</span><div>昨夜 <b>7 小时</b> · 睡得不错</div><span class="more">改一下</span></div>
+          <div class="ph-row"><span class="k">动</span><div>午休快走 <b>15 分钟</b></div><span class="more">＋ 记一笔</span></div>
+
+          <div class="moods">
+            <span>轻松</span><span class="sel">平常</span><span>有点烦</span><span>压力大</span>
+          </div>
+
+          <div class="ph-btn">保存，看明天 →</div>
+
+          <div class="ph-next"><b>明 天 的 第 一 件 事</b>午餐：食堂版 / 外卖版各一个，晚上早点收尾。</div>
+        </div>
+      </div>
+
+      <div class="show-text">
+        <h3>先把这一页做得让人想打开</h3>
+        <p>提醒发到企微，点开就落在小程序里这一页。它不只是表单：<b>日期、一句问候、三个能点开的餐照格</b>，先把「今天要记的事」变得轻。</p>
+        <ul class="show-points">
+          <li><b>一屏填完。</b>三个餐照格加睡眠、运动、情绪，拍照或点选就够，不用打很多字。</li>
+          <li><b>空着的格子也好看。</b>没记的格子显示「＋ 拍一下」，不催、不打叉。</li>
+          <li><b>填完立刻有回音。</b>点「保存」，下面就是明天的第一件事。</li>
+          <li><b>一周叠成一本。</b>七页手账自动收成一周回顾，也是阶段复盘的底子。</li>
+        </ul>
       </div>
     </div>
 
