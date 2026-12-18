@@ -157,6 +157,29 @@
   .quote{color:#3c5346}
   td.we{color:#3a5144}
 
+  /* timeline */
+  .tl{margin-top:22px}
+  .tl-item{display:grid;grid-template-columns:52px 1fr}
+  .tl-rail{position:relative;display:flex;justify-content:center}
+  .tl-rail:after{content:"";position:absolute;top:44px;bottom:-10px;width:2px;background:var(--green-line)}
+  .tl-item:last-child .tl-rail:after{display:none}
+  .tl-node{width:36px;height:36px;border-radius:50%;background:var(--green-deep);color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:4px;z-index:1;flex:none;letter-spacing:.02em}
+  .tl-card{background:var(--card);border:1px solid #e9ece5;border-radius:18px;padding:22px 26px 24px;margin-bottom:20px}
+  .tl-when{font-size:12px;letter-spacing:.16em;color:var(--green);font-weight:700}
+  .tl-card h3{font-size:19px;color:var(--green-deep);margin:6px 0 14px;font-weight:700;line-height:1.45}
+  .tl-list{list-style:none}
+  .tl-list li{position:relative;padding-left:16px;font-size:14.5px;color:var(--ink-2);line-height:1.8;margin-bottom:7px}
+  .tl-list li:before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--green)}
+  .tl-list li b{color:var(--ink);font-weight:600}
+  .tl-gain{margin-top:14px;background:var(--green-soft);border-radius:12px;padding:11px 15px;font-size:14px;color:#26452f;line-height:1.7}
+  .tl-gain b{font-weight:700;color:var(--green-deep)}
+  .minis{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .mini{background:#fbfcf9;border:1px solid #edf0ea;border-radius:12px;padding:14px 16px}
+  .mini em{font-style:normal;font-size:11.5px;font-weight:800;color:var(--green);letter-spacing:.06em;margin-right:6px}
+  .mini b{font-size:14.5px;color:var(--ink);font-weight:700}
+  .mini p{font-size:13.3px;color:var(--ink-2);line-height:1.72;margin-top:5px}
+  @media (max-width:760px){ .minis{grid-template-columns:1fr} .tl-item{grid-template-columns:42px 1fr} }
+
   /* footer */
   .foot{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--ink-3)}
 
@@ -204,7 +227,7 @@
 
 <div class="nav"><div class="nav-in">
   <b>灵知 · 28 天代谢营</b>
-  <a href="#s1">入营前</a>
+  <a href="#s1">这 28 天</a>
   <a href="#s2">每日交付</a>
   <a href="#s3">提示卡</a>
   <a href="#s4">28 天安排</a>
@@ -213,10 +236,8 @@
 <div class="wrap">
 
   <header>
-    <div class="eyebrow">灵知 AI · 28 天代谢陪跑营</div>
-    <h1>入营之前，和每一天
-      <small>一对一交付 · 服务方案汇总</small>
-    </h1>
+    <div class="eyebrow">一对一交付 · 首期</div>
+    <h1>灵知 AI 28 天代谢陪跑营</h1>
     <div class="meta">
       <span>适用：<b>首期代谢营 · 一对一</b></span>
       <span>客单价：<b>¥1,500–2,000</b></span>
@@ -224,42 +245,67 @@
     </div>
   </header>
 
-  <!-- hero -->
-  <div class="hero">
-    <div class="tag">她这 28 天会经历什么</div>
-    <p>开营前，她会和运营一对一沟通，把现在的状态、日常习惯和最想改善的事梳理清楚，形成自己的健康底稿和初步方案。营期里，她每天用<em>健康手账</em>随手记录，保存后就能看到<em>明天怎么安排</em>。有问题随时问灵知 AI，营养师也会结合一段时间的记录和沟通，适时更新她的整体方案。到结营，再回看刚来时的自己，她可能会发现一些原先没留意的变化，也会知道接下来怎么把它们留住。</p>
-  </div>
-
-  <!-- 01 -->
+  <!-- 01 timeline -->
   <section class="sec" id="s1">
-    <div class="sec-head"><span class="sec-num">01</span><h2>入营前｜先聊一次，再填一份，落成她的健康底稿</h2></div>
-    <p class="sec-desc">入营不是从付款开始，而是从一次真人的沟通开始。<b>运营负责听她说，灵知 AI 负责把信息整理成底稿，营养师据此备好第一版方案。</b></p>
+    <div class="sec-head"><span class="sec-num">01</span><h2>她这 28 天｜一条时间轴</h2></div>
+    <p class="sec-desc">她把诉求带进来，我们把它变成一份能对照的目标；每天陪她记、陪她问、陪她做；到结营，再拿回来看差异。</p>
 
-    <div class="steps">
-      <div class="step">
-        <span class="no">STEP 1</span>
-        <h3>运营一对一沟通</h3>
-        <p>企微先聊：为什么想入营、这 28 天<b>最想改善什么</b>，顺手了解她平时怎么吃、怎么动、怎么睡。</p>
+    <div class="tl">
+      <div class="tl-item">
+        <div class="tl-rail"><span class="tl-node">前</span></div>
+        <div class="tl-card">
+          <div class="tl-when">开 营 前</div>
+          <h3>建立个人健康档案，确定 28 天方案</h3>
+          <ul class="tl-list">
+            <li><b>运营一对一沟通：</b>了解她为什么来、这 28 天最想改善什么，以及饮食、活动、睡眠和体感的日常情况。</li>
+            <li><b>灵知 AI 建立个人健康档案：</b>她把饮食、活动、睡眠、体感以及与目标相关的健康信息填进小程序，灵知 AI 整理成一份个人健康档案，她可以核对。</li>
+            <li><b>灵知 AI 起草 28 天方案：</b>结合档案和她最想改善的事，起草一份覆盖饮食、活动、睡眠等内容的 28 天方案，写明这 28 天重点改善什么、从哪些变化上看得出、接下来每天怎么做。</li>
+            <li><b>营养师校验并定稿：</b>营养师逐项核对，改掉不适合她的地方，确认目标清晰、做法可行，再把定稿的 28 天方案推送到她的小程序，她确认后生效。</li>
+          </ul>
+          <div class="tl-gain"><b>她得到：</b>一份个人健康档案，和一份 AI 起草、营养师校验过的 28 天方案。</div>
+        </div>
       </div>
-      <div class="step">
-        <span class="no">STEP 2</span>
-        <h3>灵知 AI 智能问答</h3>
-        <p>发小程序问答入口，补齐<b>饮食、活动、睡眠、体感</b>及与目标相关的健康信息。能点选的尽量点选。</p>
-      </div>
-      <div class="step">
-        <span class="no">STEP 3</span>
-        <h3>形成个人健康底稿</h3>
-        <p>灵知 AI 整理成一份她可以核对的底稿：<b>现在的状态、日常习惯、想改善的事</b>。营养师据此准备初步方案。</p>
-      </div>
-      <div class="step last">
-        <span class="no">STEP 4</span>
-        <h3>首次沟通确认</h3>
-        <p>营养师在首次电话里和她确认重点，方案落到个人首页：<b>这 28 天关注什么、日常怎么做</b>。</p>
-      </div>
-    </div>
 
-    <div class="outcome">
-      <div><b>入营结束时她手上有的：</b>一份可以核对的个人健康底稿，和一份属于她自己的初步健康方案（覆盖饮食、活动、睡眠）。</div>
+      <div class="tl-item">
+        <div class="tl-rail"><span class="tl-node">28天</span></div>
+        <div class="tl-card">
+          <div class="tl-when">D 1 — D 2 8 · 每 天</div>
+          <h3>每天固定发生的事</h3>
+          <div class="minis">
+            <div class="mini">
+              <em>01</em><b>一页健康手账</b>
+              <p>三餐、饮品、睡眠、活动、情绪和体感，拍照或点选就能记。保存后，灵知 AI 结合她的档案和方案，给出明天可以继续或调整的做法。同一处反复卡住，由营养师更新方案。</p>
+            </div>
+            <div class="mini">
+              <em>02</em><b>随时问灵知 AI</b>
+              <p>饮食、活动、睡眠、体感上的疑问，或报告里看不懂的指标，都可以直接问。手账里记到的情况，会在记录下方弹出提示卡；需要专业判断的，转给营养师。</p>
+            </div>
+            <div class="mini">
+              <em>03</em><b>每天一个小活动</b>
+              <p>一个场景选择、一节短课、一条营养师专属语音、一次一对一电话，或一场主题直播。</p>
+            </div>
+            <div class="mini">
+              <em>04</em><b>目标进度一直看得见</b>
+              <p>每次打开手账和阶段回顾，都能看到当时的目标、现在做到哪、差在哪里、下一步做什么。</p>
+            </div>
+          </div>
+          <div class="tl-gain"><b>她得到：</b>每天一份次日安排、一件具体的事，和一直看得见的目标进度。</div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-rail"><span class="tl-node">结营</span></div>
+        <div class="tl-card">
+          <div class="tl-when">结 营</div>
+          <h3>对照目标看差异，衔接二期备选</h3>
+          <ul class="tl-list">
+            <li>把开营时的目标、当时的状态和现在的记录逐项对上：<b>哪些做到了、体感哪里变了、可比较的指标怎么走的、还有什么需要复测或继续观察</b>。</li>
+            <li>营养师一对一讲解报告，和她一起定下<b>未来 30 天的维持计划</b>，以及复测或咨询的安排。</li>
+            <li><b>二期备选邀约：</b>把已确诊 PMOS、近期有备孕计划、也愿意了解后续的人筛出来，列入二期备选名单；结营后由运营一对一说明二期的开营时间、内容，和先从她哪一步接上，并发出邀约。</li>
+          </ul>
+          <div class="tl-gain"><b>她带走：</b>一份 28 天结营报告、一张个人营期地图，和离营后就能用的安排。</div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -275,7 +321,7 @@
         <p>从企微点进「我的健康手账」，<b>一页就是一天</b>。早、中、晚各有一个拍照格，加餐和饮品可以补记。</p>
         <ul>
           <li><b>睡眠</b>：点选几点睡、几点起，或直接选睡了多久、醒来感觉怎样</li>
-          <li><b>运动</b>：勾选散步、跑步、力量训练、拉伸，再选时长</li>
+          <li><b>活动</b>：勾选散步、跑步、力量训练、拉伸，再选时长</li>
           <li><b>情绪和体感</b>：点选即可</li>
         </ul>
         <p>她主要用<b>拍照、点选和勾选</b>完成，想补充时再写一句。</p>
@@ -318,7 +364,7 @@
             <td>点选大概几点睡、几点起，或<b>直接选睡了多久</b>；醒来后顺手选「睡得不错 / 一般 / 还是很累」。</td>
           </tr>
           <tr>
-            <td>运动和活动</td>
+            <td>活动</td>
             <td>勾选做过的活动，再选大概时长；有现成步数也可以直接记。
               <div class="chips"><span class="chip">散步</span><span class="chip">跑步</span><span class="chip">力量训练</span><span class="chip">拉伸</span><span class="chip">记步数</span></div>
             </td>
@@ -418,14 +464,14 @@
         <tbody>
           <tr>
             <td class="dcell"><span class="dno">D1</span><b>第一张手账</b></td>
-            <td data-label="用户得到什么">看到自己的健康底稿，选一项现在就能记的内容，马上看到明天的一条安排。</td>
+            <td data-label="用户得到什么">看到自己的个人健康档案，选一项现在就能记的内容，马上看到明天的一条安排。</td>
             <td data-label="我们交付什么">运营私聊欢迎，带她亲手走一遍记录、保存和看反馈。</td>
             <td data-label="用户可能的体感" class="we">「第一天就用上了。」</td>
           </tr>
           <tr>
             <td class="dcell"><span class="dno">D2</span><b>首次营养师电话</b></td>
             <td data-label="用户得到什么">一份覆盖饮食、活动、睡眠的个人方案，以及本周先做的两件事。</td>
-            <td data-label="我们交付什么">营养师看底稿和首日记录，按她的日程定计划。营养师整理好方案后录入小程序，<b>第二天</b>她打开就能看到本周安排。</td>
+            <td data-label="我们交付什么">营养师看个人健康档案和首日记录，按她的日程定计划。营养师整理好方案后录入小程序，<b>第二天</b>她打开就能看到本周安排。</td>
             <td data-label="用户可能的体感" class="we">「她知道我忙的时候一天怎么过。」</td>
           </tr>
           <tr>
@@ -614,7 +660,7 @@
           <tr>
             <td class="dcell"><span class="dno">D28</span><b>收到我的 28 天回顾</b></td>
             <td data-label="用户得到什么">一份可以带走的结营报告、一张个人营期地图，以及下一次打开手账时就能用的计划。</td>
-            <td data-label="我们交付什么">运营一对一确认报告送达、讲解完成和下一步已明确。已确诊 PMOS、有近期备孕计划且愿意继续了解的用户，在个人复盘后私下衔接。</td>
+            <td data-label="我们交付什么">运营一对一确认报告送达、讲解完成和下一步已明确。把已确诊 PMOS、近期有备孕计划、也愿意了解后续的人列入<b>二期备选名单</b>，结营后由运营一对一发出邀约。</td>
             <td data-label="用户可能的体感" class="we">「我看得见自己这 28 天怎么过来的，也知道接下来做什么。」</td>
           </tr>
         </tbody>
