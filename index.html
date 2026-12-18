@@ -141,7 +141,31 @@
   .wt b{display:block;font-size:14.5px;color:var(--green-deep);font-weight:700;line-height:1.5}
   .wt span{display:block;font-size:12.5px;color:var(--ink-3);margin-top:4px;line-height:1.6}
 
-  .week{margin-top:34px;scroll-margin-top:70px}
+  .week{margin-top:34px;scroll-margin-top:var(--nav-offset, 70px)}
+  section{scroll-margin-top:var(--nav-offset, 70px)}
+  .week-outcome{margin:0 0 14px;padding:10px 14px;background:var(--green-soft);border-radius:10px;font-size:14px;color:var(--ink-2)}
+  .week-outcome b{color:var(--green-deep)}
+  .first-experience{margin-top:18px;padding:20px 24px;border-radius:16px;background:var(--green-soft);color:var(--green-deep)}
+  .first-experience h3{font-size:18px;margin-bottom:8px}
+  .first-experience p{font-size:14px;margin-top:8px}
+  .first-experience .chips{gap:8px;margin:10px 0}
+  .first-experience .chip{background:var(--card);border:1px solid var(--green-line)}
+  table.days tr[id]{scroll-margin-top:var(--nav-offset, 70px)}
+  .kind{display:inline-block;margin-top:5px;font-size:10.5px;font-weight:700;letter-spacing:.02em;padding:1px 8px;border-radius:20px;line-height:1.7;white-space:nowrap}
+  .kind.tel{background:#f7e2c0;color:#8a5512}
+  .kind.voice{background:#faedd2;color:#8e6a25}
+  .kind.live{background:#ebe1f8;color:#63419a}
+  .kind.course{background:#d9edf2;color:#1d6072}
+  .kind.inter{background:#e2f0e4;color:#2b6a44}
+  .kind.review{background:#e8e8e1;color:#5d6156}
+  table.days tbody tr.tel td,table.days tbody tr.tel:nth-child(even) td{background:#fdf5e8}
+  table.days tbody tr.voice td,table.days tbody tr.voice:nth-child(even) td{background:#fdf8ec}
+  table.days tbody tr.live td,table.days tbody tr.live:nth-child(even) td{background:#f8f3fd}
+  table.days tbody tr.course td,table.days tbody tr.course:nth-child(even) td{background:#f1f9fa}
+  .legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin:4px 0 6px;font-size:13px;color:var(--ink-2)}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .legend i{width:16px;height:10px;border-radius:5px;display:inline-block}
+  @media (max-width:560px){:root{--nav-offset:108px}}
   .wk-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
   .wk-badge{flex:none;background:var(--green-deep);color:#fff;border-radius:12px;padding:7px 14px;font-size:13px;font-weight:700;letter-spacing:.06em}
   .wk-head h3{font-size:19px;font-weight:700;color:var(--green-deep);line-height:1.45}
@@ -182,7 +206,7 @@
 
   /* ledger preview */
   .showcase{display:grid;grid-template-columns:330px 1fr;gap:30px;align-items:center;background:var(--card);border:1px solid #e9ece5;border-radius:22px;padding:28px 32px;margin-top:8px}
-  .phone{width:316px;border-radius:36px;background:#1f2d24;padding:9px;box-shadow:0 24px 44px -24px rgba(31,77,51,.55);margin:0 auto}
+  .phone{width:min(100%,316px);border-radius:36px;background:#1f2d24;padding:9px;box-shadow:0 24px 44px -24px rgba(31,77,51,.55);margin:0 auto}
   .ph{background:linear-gradient(180deg,#eef6ee 0%,#fbfaf4 46%,#fdfcf8 100%);border-radius:28px;overflow:hidden;padding:18px 15px 16px}
   .ph-date{font-size:11px;letter-spacing:.1em;color:#7d8d82}
   .ph-hi{font-size:17px;font-weight:700;color:#1f4d33;margin:3px 0 14px}
@@ -197,7 +221,7 @@
   .ph-row .k{font-size:9.5px;color:#95a498;letter-spacing:.08em;margin-right:2px}
   .ph-row b{font-weight:600}
   .ph-row .more{margin-left:auto;font-size:9.5px;color:#2f7a4f;background:#eaf2ec;border-radius:20px;padding:1px 8px}
-  .moods{display:flex;gap:5px;margin-top:8px}
+  .moods{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
   .moods span{font-size:10.5px;padding:4px 9px;border-radius:20px;background:#fff;border:1px solid #e6eae3;color:#6d7e72}
   .moods span.sel{background:#2f7a4f;border-color:#2f7a4f;color:#fff}
   .ph-btn{margin-top:12px;background:linear-gradient(135deg,#2f7a4f,#1f4d33);color:#fff;text-align:center;border-radius:12px;padding:10px;font-size:12.5px;font-weight:700;letter-spacing:.02em}
@@ -292,7 +316,7 @@
             <li><b>运营一对一沟通：</b>了解她为什么来、这 28 天最想改善什么，以及饮食、运动、睡眠和体感的日常情况。</li>
             <li><b>灵知 AI 建立个人健康档案：</b>她把饮食、运动、睡眠、体感以及与目标相关的健康信息填进小程序，灵知 AI 整理成一份个人健康档案，她可以核对。</li>
             <li><b>灵知 AI 起草 28 天方案：</b>结合档案和她最想改善的事，起草一份覆盖饮食、运动、睡眠等内容的 28 天方案，写明这 28 天重点改善什么、从哪些变化上看得出、接下来每天怎么做。</li>
-            <li><b>营养师校验并定稿：</b>营养师逐项核对，改掉不适合她的地方，确认目标清晰、做法可行；营养师确认后，定稿自动推送到她的小程序主页，她确认后生效。</li>
+            <li><b>营养师校验并定稿：</b>开营当天（D1）由营养师电话沟通，结合档案校验目标与方案；定稿后，系统于次日自动推送到她的小程序主页。</li>
           </ul>
           <div class="tl-gain"><b>她得到：</b>一份个人健康档案，和一份 AI 起草、营养师校验过的 28 天方案。</div>
         </div>
@@ -301,7 +325,7 @@
       <div class="tl-item">
         <div class="tl-rail"><span class="tl-node">28天</span></div>
         <div class="tl-card">
-          <div class="tl-when">D 1 — D 2 8 · 每 天</div>
+          <div class="tl-when">D1–D28 · 营期内</div>
           <h3>每天固定发生的事</h3>
           <div class="minis">
             <div class="mini">
@@ -313,7 +337,7 @@
               <p>饮食、运动、睡眠、体感上的疑问，或报告里看不懂的指标，都可以直接问；手账里记到的情况，会在记录下方弹出提示卡。营养相关的专业判断由灵知 AI 直接完成；涉及诊断、用药、异常指标解读，或需要改动 28 天方案时，才转给营养师或医生。</p>
             </div>
             <div class="mini">
-              <em>03</em><b>每天一个小活动</b>
+              <em>03</em><b>当天专属安排</b>
               <p>一个场景选择、一节短课、一条营养师专属语音、一次一对一电话，或一场主题直播。</p>
             </div>
             <div class="mini">
@@ -343,33 +367,33 @@
 
   <!-- 02 -->
   <section class="sec" id="s2">
-    <div class="sec-head"><span class="sec-num">02</span><h2>每日固定交付｜三件事，每天都会发生</h2></div>
-    <p class="sec-desc">营期里她每天收到三样东西：<b>一条手账提醒、一次即时的次日安排、一条当天的专属安排</b>。手账是入口，次日安排是回路，专属安排是当天的那一件具体的事。</p>
+    <div class="sec-head"><span class="sec-num">02</span><h2>每日固定交付｜打开小程序就能看见</h2></div>
+    <p class="sec-desc">小程序首页放在一起的是<b>健康手账、每日行动计划和今天的专属安排</b>。她想记录、看明天怎么做，或问灵知 AI，都可以从这里开始。</p>
 
     <div class="deliveries">
       <div class="deliv">
         <div class="big">01</div>
-        <h3>一条健康手账提醒</h3>
-        <p>提醒发到企微，点开就是小程序里的「我的健康手账」，<b>一页就是一天</b>。早、中、晚各有一个拍照格，加餐和饮品可以补记。</p>
+        <h3>我的健康手账</h3>
+        <p>打开灵知 AI 小程序，进入「我的健康手账」，<b>一页就是一天</b>。早、中、晚各有一个拍照格，已拍的餐照直接显示在卡片上，加餐和饮品可以补记。</p>
         <ul>
           <li><b>睡眠</b>：点选几点睡、几点起，或直接选睡了多久、醒来感觉怎样</li>
           <li><b>运动</b>：勾选散步、跑步、力量训练、拉伸，再选时长</li>
           <li><b>情绪和体感</b>：点选即可</li>
         </ul>
-        <p>她主要用<b>拍照、点选和勾选</b>完成，想补充时再写一句。</p>
+        <p>她主要用<b>拍照、点选和勾选</b>完成。格子可以留白，记一项也能保存。</p>
       </div>
 
       <div class="deliv">
         <div class="big">02</div>
-        <h3>保存后，立即看到次日安排</h3>
-        <p>灵知 AI 把当天记录和她<b>当前的个人健康方案</b>放在一起看，在已有方案范围内调整明天要做的事。</p>
-        <p>比如晚饭后她勾了「吃得有点撑」，次日卡片就给她两个明天的午餐搭配——<b>食堂版和外卖版各一个</b>；运动则结合她当天的状态和原方案来安排。</p>
-        <p><b>即时调整由 AI 给出。</b>某个做法反复做不动、或同一个问题连续几天出现，运营私聊了解，再由营养师结合这段时间的记录和沟通，确认是否更新整体方案。</p>
+        <h3>每日行动计划</h3>
+        <p>保存手账后，灵知 AI 结合当天记录和她<b>当前的个人健康方案</b>，立刻给出明天的一条重点安排，并说明为什么建议这样做。</p>
+        <p>比如她两次记了「晚饭前饿得慌」，灵知 AI 可以从已有方案里调出她下午用得上的加餐选项。</p>
+        <p><b>日常调整由灵知 AI 给出。</b>连续漏记或反复卡住，先由 AI 提醒，仍有困难再由运营一对一跟进。整体方案的调整由营养师确认。</p>
       </div>
 
       <div class="deliv">
         <div class="big">03</div>
-        <h3>一条当天的专属安排</h3>
+        <h3>今天的专属安排</h3>
         <p>根据营期节点和她当下的情况，每天有一件具体的事：</p>
         <ul>
           <li>一个<b>场景选择</b>或小互动</li>
@@ -378,11 +402,11 @@
           <li>一次<b>一对一电话</b>提醒</li>
           <li>一场主题<b>直播</b>的观看入口</li>
         </ul>
-        <p>电话日提前收她最想问的问题，通话后的调整由营养师整理录入，第二天在个人页看到；直播日企微私发入口，她可以提前提交自己的问题。</p>
+        <p>电话和直播可以提前收题。手账识别到她当下遇到的具体问题时，会显示提示卡。可挪的预排内容可以顺延。</p>
       </div>
     </div>
 
-    <div class="block-title">「我的健康手账」长什么样 <small>打开小程序的第一眼</small></div>
+    <div class="block-title">「我的健康手账」长什么样 <small>小程序界面示意</small></div>
     <div class="showcase">
       <div class="phone">
         <div class="ph">
@@ -410,15 +434,21 @@
 
       <div class="show-text">
         <h3>先把这一页做得让人想打开</h3>
-        <p>提醒发到企微，点开就落在小程序里这一页。它不只是表单：<b>日期、一句问候、三个能点开的餐照格</b>，先把「今天要记的事」变得轻。</p>
+        <p>打开小程序就能看到今天这一页。上方是<b>日期和一句问候</b>，餐照像照片一样收在三个格子里。</p>
         <ul class="show-points">
-          <li><b>一屏填完。</b>三个餐照格加睡眠、运动、情绪，拍照或点选就够，不用打很多字。</li>
+          <li><b>在同一页随手记。</b>三餐、睡眠、运动、情绪和体感，拍照或点选就够。</li>
           <li><b>空着的格子也好看。</b>没记的格子显示「＋ 拍一下」，不催、不打叉。</li>
           <li><b>填完立刻有回音。</b>点「保存」，下面就是明天的第一件事。</li>
           <li><b>一周叠成一本。</b>七页手账自动收成一周回顾，也是阶段复盘的底子。</li>
         </ul>
       </div>
     </div>
+
+    <aside class="first-experience">
+      <h3>D1｜今天最想让灵知帮你拿个主意的是哪件事？</h3>
+      <div class="chips"><span class="chip">这一餐怎么搭</span><span class="chip">今天怎么动</span><span class="chip">今晚怎么收尾</span></div>
+      <p>她任选一个，拍一张照片或点两下，就能拿到一条当天用得上的建议，选中后存进第一张手账。当天营养师来电，把最想改的那件事定下来。<a href="#day-1">看 D1 的交付</a></p>
+    </aside>
 
     <div class="block-title">「我的健康手账」里记什么 <small>一页一天，拍照 / 点选 / 勾选为主</small></div>
     <div class="sheet">
@@ -516,63 +546,73 @@
   <!-- 04 -->
   <section class="sec" id="s4">
     <div class="sec-head"><span class="sec-num">04</span><h2>D1–D28｜每天的固定交付之上，加一件具体的事</h2></div>
-    <p class="sec-desc">每天两条触达照旧：<b>一条健康手账提醒（保存后立刻看到次日安排），一条当天的专属安排</b>。下表写的，是那条「专属安排」每天具体是什么。有真实情况发生时，当天就换成提示卡，预排内容顺延。四次营养师电话排在 <b>D2、D9、D16、D27</b>（首期排班建议）。</p>
+    <p class="sec-desc">每天两条触达照旧：<b>一条健康手账提醒（保存后立刻看到次日安排），一条当天的专属安排</b>。下表写的，是那条「专属安排」每天具体是什么。有真实情况发生时，当天就换成提示卡，预排内容顺延。四次营养师电话排在 <b>D1、D9、D16、D27</b>（首期排班建议）。每行的小色标是当天的安排类型。</p>
+
+    <div class="legend">
+      <span><i style="background:#f7e2c0"></i>营养师电话</span>
+      <span><i style="background:#faedd2"></i>营养师语音</span>
+      <span><i style="background:#ebe1f8"></i>专场直播</span>
+      <span><i style="background:#d9edf2"></i>短课</span>
+      <span><i style="background:#e2f0e4"></i>小互动 · 场景</span>
+      <span><i style="background:#e8e8e1"></i>复盘 · 回顾</span>
+    </div>
 
     <div class="week-tabs">
-      <a class="wt" href="#w1"><em>WEEK 1</em><b>每记一项，就知道它能帮自己做什么</b><span>D1–D7</span></a>
-      <a class="wt" href="#w2"><em>WEEK 2</em><b>把建议拿到真实生活里试</b><span>D8–D14</span></a>
-      <a class="wt" href="#w3"><em>WEEK 3</em><b>加班、出差或吃多了，日子还能接着过</b><span>D15–D21</span></a>
-      <a class="wt" href="#w4"><em>WEEK 4</em><b>看见变化，先在营里试一次离营后的安排</b><span>D22–D28</span></a>
+      <a class="wt" href="#w1"><em>WEEK 1</em><b>先用起来，再定下自己的节奏</b><span>D1–D7</span></a>
+      <a class="wt" href="#w2"><em>WEEK 2</em><b>把几件日常小事做顺</b><span>D8–D14</span></a>
+      <a class="wt" href="#w3"><em>WEEK 3</em><b>加班、出差、聚餐也有办法接回来</b><span>D15–D21</span></a>
+      <a class="wt" href="#w4"><em>WEEK 4</em><b>看看哪儿变了，带着办法离营</b><span>D22–D28</span></a>
     </div>
 
     <!-- WEEK 1 -->
     <div class="week" id="w1">
-      <div class="wk-head"><span class="wk-badge">第 1 周 · D1–D7</span><h3>每记一项，就知道它能帮自己做什么</h3></div>
+      <div class="wk-head"><span class="wk-badge">第 1 周 · D1–D7</span><h3>先用起来，再定下自己的节奏</h3></div>
+      <p class="week-outcome">本周交付<b>一份个人方案、一张首周回顾卡</b>。第一周覆盖饮食、运动和睡眠，每天用一个真实的生活问题带出一项能力。</p>
       <table class="days">
         <colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>
         <thead><tr><th>当天核心要素</th><th>用户得到什么</th><th>我们交付什么</th><th>用户可能的体感</th></tr></thead>
         <tbody>
-          <tr>
-            <td class="dcell"><span class="dno">D1</span><b>第一张手账</b></td>
-            <td data-label="用户得到什么">看到自己的个人健康档案，选一项现在就能记的内容，马上看到明天的一条安排。</td>
-            <td data-label="我们交付什么">运营私聊欢迎，带她亲手走一遍记录、保存和看反馈。</td>
-            <td data-label="用户可能的体感" class="we">「第一天就用上了。」</td>
+          <tr id="day-1" class="tel">
+            <td class="dcell"><span class="dno">D1</span><b>开营＋第一次营养师电话</b><span class="kind tel">营养师电话</span></td>
+            <td data-label="用户得到什么">进营先在首页挑一件事，拿到一条当天就能用的建议；当天和营养师通话，聊清最想改善什么、怎么看出变化。</td>
+            <td data-label="我们交付什么">首页三个入口由灵知 AI 即时反馈；营养师带着个人健康档案与她沟通，校验 AI 拟定的目标与方案，定稿后次日自动推送到主页。</td>
+            <td data-label="用户可能的体感" class="we">「第一天就有人把这件事跟我聊明白了。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D2</span><b>首次营养师电话</b></td>
-            <td data-label="用户得到什么">一份覆盖饮食、运动、睡眠的个人方案，以及本周先做的两件事。</td>
-            <td data-label="我们交付什么">营养师看个人健康档案和首日记录，按她的日程定计划。营养师整理好方案后录入小程序，<b>第二天</b>她打开就能看到本周安排。</td>
-            <td data-label="用户可能的体感" class="we">「她知道我忙的时候一天怎么过。」</td>
+          <tr id="day-2" class="inter">
+            <td class="dcell"><span class="dno">D2</span><b>我的方案到了，今天先试一条</b><span class="kind inter">小互动 · 场景</span></td>
+            <td data-label="用户得到什么">在主页看到个人目标和第一周安排，挑一条当天能试的。选了饮食，可以直接拍下平常吃的一餐。</td>
+            <td data-label="我们交付什么">系统自动推送方案。餐照由灵知 AI 即时识别、给反馈，结果可以纠正，选中的做法存回行动计划。</td>
+            <td data-label="用户可能的体感" class="we">「方案打开就能用，拍完也立刻有回音。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D3</span><b>拍一顿平时真吃的饭</b></td>
-            <td data-label="用户得到什么">拍下后立刻看到灵知 AI 对这顿饭的搭配分析和一条调整建议。</td>
-            <td data-label="我们交付什么">灵知 AI 基于识餐结果和她的方案给出即时反馈，保存后带进明天的安排。</td>
-            <td data-label="用户可能的体感" class="we">「拍完马上就有反馈，下一顿就能试。」</td>
+          <tr id="day-3" class="course">
+            <td class="dcell"><span class="dno">D3</span><b>今天不想专门锻炼，怎么动一点？</b><span class="kind course">短课</span></td>
+            <td data-label="用户得到什么">看完短课，在散步、居家活动或原定运动的短版里，挑一个今天做得了的。</td>
+            <td data-label="我们交付什么">发短课《没整块时间，也能动一点》，配可以直接跟做的动作；做完点「刚刚好」或「下次再短点」，结果写进手账。</td>
+            <td data-label="用户可能的体感" class="we">「今天没整块时间，也能做一点。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D4</span><b>在我的一天里找个运动时段</b></td>
-            <td data-label="用户得到什么">有一个自己挑的运动时段，外加忙时可用的短版本。</td>
-            <td data-label="我们交付什么">把午休、通勤、下班等真实空档摆给她选。选完直接存进安排，次日看有没有用上。</td>
-            <td data-label="用户可能的体感" class="we">「这个时间我真能腾出来。」</td>
+          <tr id="day-4" class="course">
+            <td class="dcell"><span class="dno">D4</span><b>下班了，脑子还没下班</b><span class="kind course">短课</span></td>
+            <td data-label="用户得到什么">按今晚的状态挑一个收尾动作。睡前还在回消息、刷手机停不下来，可以分别点开看。</td>
+            <td data-label="我们交付什么">发短课《睡前那一小时》，再给两个今晚可试的做法，选一个存进安排。次晨手账只需点一下醒来感觉。</td>
+            <td data-label="用户可能的体感" class="we">「说的就是我晚上那会儿，今晚能试。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D5</span><b>我一般是在哪一步晚睡的？</b></td>
-            <td data-label="用户得到什么">选出一个让自己迟迟没去睡的场景，拿到今晚就能试的做法。</td>
-            <td data-label="我们交付什么">对应发一段短课。若她说下班后还要处理工作，就从工作怎么收尾聊起。</td>
-            <td data-label="用户可能的体感" class="we">「这条说的是我晚上真会遇到的事。」</td>
+          <tr id="day-5" class="inter">
+            <td class="dcell"><span class="dno">D5</span><b>菜单发我，到了就会点</b><span class="kind inter">小互动 · 场景</span></td>
+            <td data-label="用户得到什么">用一张真实菜单拿到两个她愿意点的组合。平时自己做饭的人可以拍现有食材。</td>
+            <td data-label="我们交付什么">灵知按她的口味和方案给选项，选中的组合存进常用页。</td>
+            <td data-label="用户可能的体感" class="we">「是我那家店真的点得到的。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D6</span><b>最近一顿不好安排的饭</b></td>
-            <td data-label="用户得到什么">带着一张菜单或一个饭局安排，提前选好到时候想怎么吃。</td>
-            <td data-label="我们交付什么">运营私发场景入口。用户发来自己的菜单或场合，灵知给几个选择。</td>
-            <td data-label="用户可能的体感" class="we">「到了现场我已经有想法了。」</td>
+          <tr id="day-6" class="live">
+            <td class="dcell"><span class="dno">D6</span><b>开营直播｜第一周最容易卡在哪</b><span class="kind live">专场直播</span></td>
+            <td data-label="用户得到什么">看营养师拆解几个常见场景：一顿不知道怎么搭、忙起来忘了记、睡不好没精神。可以提前提问。</td>
+            <td data-label="我们交付什么">运营提前收题；营养师直播讲清并回答问题，结束后发回放和一张要点卡，错过也能看回放。</td>
+            <td data-label="用户可能的体感" class="we">「原来不只我一个人卡在这儿。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D7</span><b>营养师回看我的这一周</b></td>
-            <td data-label="用户得到什么">从实际记录里看到一条和本人目标有关的发现，以及下周可以继续的两件事。</td>
-            <td data-label="我们交付什么">营养师在小程序发个人回顾，可配一条语音。引用她的一条实际记录或原话。</td>
-            <td data-label="用户可能的体感" class="we">「这一周记的东西，真的有人看过。」</td>
+          <tr id="day-7" class="review">
+            <td class="dcell"><span class="dno">D7</span><b>我的第一周，哪一招值得留下？</b><span class="kind review">复盘 · 回顾</span></td>
+            <td data-label="用户得到什么">看到已试过的做法、哪一项最顺手，以及下周优先做什么。</td>
+            <td data-label="我们交付什么">灵知汇总实际记录，营养师引用一条本人记录给反馈。小程序把起点、目前进度和下一步放在一起。</td>
+            <td data-label="用户可能的体感" class="we">「我记的东西有人看，也确实用上了。」</td>
           </tr>
         </tbody>
       </table>
@@ -580,52 +620,53 @@
 
     <!-- WEEK 2 -->
     <div class="week" id="w2">
-      <div class="wk-head"><span class="wk-badge">第 2 周 · D8–D14</span><h3>把建议拿到真实生活里试</h3></div>
+      <div class="wk-head"><span class="wk-badge">第 2 周 · D8–D14</span><h3>把几件日常小事做顺</h3></div>
+      <p class="week-outcome">本周交付<b>一张个人行动卡</b>。每个办法都标明她在哪种情况下试过、愿不愿意再用。</p>
       <table class="days">
         <colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>
         <thead><tr><th>当天核心要素</th><th>用户得到什么</th><th>我们交付什么</th><th>用户可能的体感</th></tr></thead>
         <tbody>
-          <tr>
-            <td class="dcell"><span class="dno">D8</span><b>冰箱里这几样，今晚怎么搭？</b></td>
-            <td data-label="用户得到什么">用家里现有食材搭出一顿，外食用户也可发食堂菜单。</td>
-            <td data-label="我们交付什么">小程序接收食材照片或文字，按她的方案给两种可选搭配，并存下她选的那一种。</td>
-            <td data-label="用户可能的体感" class="we">「不用为了进营另买一堆东西。」</td>
+          <tr id="day-8" class="inter">
+            <td class="dcell"><span class="dno">D8</span><b>冰箱里这几样，今晚怎么搭？</b><span class="kind inter">小互动 · 场景</span></td>
+            <td data-label="用户得到什么">用手边已有的食材搭出一顿，外食也可以选食堂版。</td>
+            <td data-label="我们交付什么">灵知给两种做法，用户选一个直接保存。</td>
+            <td data-label="用户可能的体感" class="we">「不用再去买一堆东西。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D9</span><b>第二次营养师电话</b></td>
-            <td data-label="用户得到什么">知道首周哪项做法可以保留，哪项要换，以及接下来怎么判断适不适合。</td>
-            <td data-label="我们交付什么">营养师拿两条实际记录来聊。把调整落实到具体一餐、一个时段或一个日程，整理后录入个人方案，次日她就能看到。</td>
-            <td data-label="用户可能的体感" class="we">「我试过之后，她真的帮我改了。」</td>
+          <tr id="day-9" class="tel">
+            <td class="dcell"><span class="dno">D9</span><b>第二次营养师电话</b><span class="kind tel">营养师电话</span></td>
+            <td data-label="用户得到什么">知道这几天哪项值得留、哪项可以再改。</td>
+            <td data-label="我们交付什么">带着她试过的两件事聊，把改动落实到具体场景。调整整理后次日展示。</td>
+            <td data-label="用户可能的体感" class="we">「她接着我上次说的话聊。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D10</span><b>我常买的那杯怎么点？</b></td>
-            <td data-label="用户得到什么">在自己常点的饮品里选出喜欢、也符合当前计划的版本。</td>
-            <td data-label="我们交付什么">用户发菜单或杯身。灵知识别已知信息，确认规格、甜度和加料，再给可选点法。</td>
-            <td data-label="用户可能的体感" class="we">「我下次打开点单页就会选了。」</td>
+          <tr id="day-10" class="inter">
+            <td class="dcell"><span class="dno">D10</span><b>常点的那杯，给我留个好喝的版本</b><span class="kind inter">小互动 · 场景</span></td>
+            <td data-label="用户得到什么">从常买的饮品里挑一个下次愿意复点的版本。</td>
+            <td data-label="我们交付什么">她拍菜单或选杯型、甜度和加料，灵知根据已确认的信息给出选项。</td>
+            <td data-label="用户可能的体感" class="we">「我下次可以照着点。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D11</span><b>下午两三点突然没精神，我先看哪里？</b></td>
-            <td data-label="用户得到什么">把当天午饭、昨晚睡眠和午后运动放在一起看，找一个明天值得试的调整。</td>
-            <td data-label="我们交付什么">灵知把相关记录并排放在一张卡上，按当前方案给一个可试动作。</td>
-            <td data-label="用户可能的体感" class="we">「我有个具体的办法可以试试看。」</td>
+          <tr id="day-11" class="inter">
+            <td class="dcell"><span class="dno">D11</span><b>下午电量告急，明天先试哪一招？</b><span class="kind inter">小互动 · 场景</span></td>
+            <td data-label="用户得到什么">看见当天午饭、昨晚睡眠和午后运动有哪些记录，挑一件明天可以试的。</td>
+            <td data-label="我们交付什么">把已有信息并排显示，选中的做法直接进明日计划。</td>
+            <td data-label="用户可能的体感" class="we">「总在这个点犯困，终于有个办法可以先试。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D12</span><b>时间变了，计划怎么挪？</b></td>
-            <td data-label="用户得到什么">午饭推迟、午休被占或晚上要晚到家时，能把原计划挪到自己有空的地方。</td>
-            <td data-label="我们交付什么">让用户点开某条安排，选「改时间」或「用短版」。改完直接更新当天页面。</td>
-            <td data-label="用户可能的体感" class="we">「今天临时变了，我还能照着做。」</td>
+          <tr id="day-12" class="inter">
+            <td class="dcell"><span class="dno">D12</span><b>今天事情太多，留哪个短版？</b><span class="kind inter">小互动 · 场景</span></td>
+            <td data-label="用户得到什么">在已有行动里挑一项换成今天做得了的版本。</td>
+            <td data-label="我们交付什么">从方案调出已设好的短版，点一下就切换。</td>
+            <td data-label="用户可能的体感" class="we">「今天很忙，计划还是接得上。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D13</span><b>我今天就是特别想吃这个</b></td>
-            <td data-label="用户得到什么">针对当天真实想吃的食物，拿到一个自己愿意选的安排。用户主动提到经期时，可以走经期专属入口。</td>
-            <td data-label="我们交付什么">在个人手账里根据当下的食欲、用餐情况和可选食物反馈。</td>
-            <td data-label="用户可能的体感" class="we">「我跟她说我就是想吃，她能接着帮我想办法。」</td>
+          <tr id="day-13" class="inter">
+            <td class="dcell"><span class="dno">D13</span><b>今天就是馋这一口</b><span class="kind inter">小互动 · 场景</span></td>
+            <td data-label="用户得到什么">把当下想吃的东西说给灵知，拿到她愿意接受的选择。</td>
+            <td data-label="我们交付什么">支持拍照或点选。已有相关记录时主动出现提示卡，由她点开确认情况。</td>
+            <td data-label="用户可能的体感" class="we">「我可以直接说我想吃什么。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D14</span><b>两周复盘</b></td>
-            <td data-label="用户得到什么">一张写得明白的个人行动卡，知道哪些办法已经用上、哪些需要调整。</td>
-            <td data-label="我们交付什么">营养师结合实际执行、体感和可比数据写下判断，确认下周重点。</td>
-            <td data-label="用户可能的体感" class="we">「我知道自己已经摸索出哪几招了。」</td>
+          <tr id="day-14" class="review">
+            <td class="dcell"><span class="dno">D14</span><b>两周了，看看什么已经做顺了</b><span class="kind review">复盘 · 回顾</span></td>
+            <td data-label="用户得到什么">对照入营目标，看到自己已经用上的做法、观察到的变化和接下来要调整的一项。</td>
+            <td data-label="我们交付什么">营养师复核两周回顾，更新个人行动卡。</td>
+            <td data-label="用户可能的体感" class="we">「我知道这两周具体做成了什么。」</td>
           </tr>
         </tbody>
       </table>
@@ -633,52 +674,53 @@
 
     <!-- WEEK 3 -->
     <div class="week" id="w3">
-      <div class="wk-head"><span class="wk-badge">第 3 周 · D15–D21</span><h3>遇到加班、出差或吃多了，日子还能接着过</h3></div>
+      <div class="wk-head"><span class="wk-badge">第 3 周 · D15–D21</span><h3>加班、出差、聚餐也有办法接回来</h3></div>
+      <p class="week-outcome">本周交付<b>她自己能用的备用办法</b>。吃撑、晚归等入口从 D1 就能用。这一周把用过的办法整理好，优先处理她当天遇到的事。</p>
       <table class="days">
         <colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>
         <thead><tr><th>当天核心要素</th><th>用户得到什么</th><th>我们交付什么</th><th>用户可能的体感</th></tr></thead>
         <tbody>
-          <tr>
-            <td class="dcell"><span class="dno">D15</span><b>把最近一个难安排的日子发来</b></td>
-            <td data-label="用户得到什么">下一次晚归、出差、带娃或者聚餐，有一套可以先放进日程的安排。</td>
-            <td data-label="我们交付什么">请她只发一个即将发生的场景，问清地点、时间和手边条件，先给适合那一天的版本。</td>
-            <td data-label="用户可能的体感" class="we">「我还没忙起来，你们已经帮我想好了。」</td>
+          <tr id="day-15" class="inter">
+            <td class="dcell"><span class="dno">D15</span><b>这周哪种日子最容易打乱节奏？</b><span class="kind inter">小互动 · 场景</span></td>
+            <td data-label="用户得到什么">选一个近期可能碰到的场景，先看到一个备用做法。</td>
+            <td data-label="我们交付什么">从她记录过的难点给几个可选场景，一键选中。</td>
+            <td data-label="用户可能的体感" class="we">「这周正好有这样的日子。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D16</span><b>第三次营养师电话</b></td>
-            <td data-label="用户得到什么">解决一个反复出现的卡点，再定两套常用备用做法。</td>
-            <td data-label="我们交付什么">从最近手账里挑反复出现的问题，和用户一起定「什么时候用」「当时具体怎么做」。</td>
-            <td data-label="用户可能的体感" class="we">「她知道我老是卡在哪儿。」</td>
+          <tr id="day-16" class="tel">
+            <td class="dcell"><span class="dno">D16</span><b>第三次营养师电话</b><span class="kind tel">营养师电话</span></td>
+            <td data-label="用户得到什么">解决一个反复卡住的问题，定好她最常用的备用做法。</td>
+            <td data-label="我们交付什么">营养师结合手账校验合适的做法，整理后存入方案，次日可见。</td>
+            <td data-label="用户可能的体感" class="we">「她知道我每次是在哪儿卡住的。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D17</span><b>有一顿吃多了，接下来怎么搭菜？</b></td>
-            <td data-label="用户得到什么">如果刚好遇到这件事，可以当场拿到下一餐和随后几天的搭配。有别的临时状况，就优先处理她当前的问题。</td>
-            <td data-label="我们交付什么">从手账接住她输入的场景，给按食堂、外卖或家里现有食材能执行的组合，次日跟进她用上了哪一个。</td>
-            <td data-label="用户可能的体感" class="we">「昨天吃得有点多，今天我知道怎么接回去了。」</td>
+          <tr id="day-17" class="inter">
+            <td class="dcell"><span class="dno">D17</span><b>吃撑了，下一顿怎么接？</b><span class="kind inter">小互动 · 场景</span></td>
+            <td data-label="用户得到什么">拿到下一餐的选法。有需要时，还能看接下来两三天的搭配。</td>
+            <td data-label="我们交付什么">从手账提示卡打开，按食堂、外卖或在家做饭提供选项，帮她接回平常的三餐节奏。</td>
+            <td data-label="用户可能的体感" class="we">「下一顿怎么安排，我不用再纠结。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D18</span><b>出门在外怎么吃、怎么动？</b></td>
-            <td data-label="用户得到什么">根据酒店、车站、商场或临时办公点，拿到适合当天的餐食选择和运动安排。</td>
-            <td data-label="我们交付什么">只问她在哪里、最缺什么。按个人计划给两个附近常见、自己选得动的备选。</td>
-            <td data-label="用户可能的体感" class="we">「出差时我也有能用的版本。」</td>
+          <tr id="day-18" class="course">
+            <td class="dcell"><span class="dno">D18</span><b>出门在外，手边有什么就用什么</b><span class="kind course">短课</span></td>
+            <td data-label="用户得到什么">从便利店、车站或酒店的常见选项里，找到适合当天的吃法和运动安排。</td>
+            <td data-label="我们交付什么">发短课《出门在外怎么吃》，只问她在哪里、最缺什么，再按便利店、车站或酒店的常见选项给两个自己选得动的备选。</td>
+            <td data-label="用户可能的体感" class="we">「出门时也能用得上。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D19</span><b>加班回家已经很晚，今晚怎么收尾？</b></td>
-            <td data-label="用户得到什么">将吃饭、收尾和休息排个先后，知道今晚先做哪一件。</td>
-            <td data-label="我们交付什么">读取她填的到家时间和当天状态，调出已确认的晚归安排。第二天回看她实际用了哪一步。</td>
-            <td data-label="用户可能的体感" class="we">「我累的时候点开看一眼就够了。」</td>
+          <tr id="day-19" class="inter">
+            <td class="dcell"><span class="dno">D19</span><b>到家太晚，今晚先顾哪件事？</b><span class="kind inter">小互动 · 场景</span></td>
+            <td data-label="用户得到什么">按她当下的状态拿到一个晚归版安排。</td>
+            <td data-label="我们交付什么">她只选「还没吃饭」「吃过了」或「累了想早点休息」，灵知调出对应做法。</td>
+            <td data-label="用户可能的体感" class="we">「到家累得不想想，点一下就行。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D20</span><b>营养师给我回一条专属语音</b></td>
-            <td data-label="用户得到什么">拿到一个反复困扰自己的问题的解释和做法。</td>
-            <td data-label="我们交付什么">从她最近的留言、AI 转人工问题或手账里选一个真实卡点，营养师结合对应记录回复。</td>
-            <td data-label="用户可能的体感" class="we">「这是她特意回答我那天问的事。」</td>
+          <tr id="day-20" class="voice">
+            <td class="dcell"><span class="dno">D20</span><b>把那个一直想问的问题发来</b><span class="kind voice">营养师语音</span></td>
+            <td data-label="用户得到什么">收到营养师针对本人问题的一条专属语音。</td>
+            <td data-label="我们交付什么">从她留下的问题里选一条，由营养师结合对应记录回复。遇到专题直播，也可以提前提交问题。</td>
+            <td data-label="用户可能的体感" class="we">「这条回答说的就是我的情况。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D21</span><b>把已经试过的备用安排存下来</b></td>
-            <td data-label="用户得到什么">一页存好自己在忙日、外出或聚餐时真正用得上的做法，日后能按场景打开。</td>
-            <td data-label="我们交付什么">营养师核对实际使用情况，将备用安排保存到个人方案，并回应仍然卡住的那一项。</td>
-            <td data-label="用户可能的体感" class="we">「下次遇到同样的事，我能直接翻出来。」</td>
+          <tr id="day-21" class="inter">
+            <td class="dcell"><span class="dno">D21</span><b>把这几招存成常用</b><span class="kind inter">小互动 · 场景</span></td>
+            <td data-label="用户得到什么">在小程序随时翻到已经用过的备用做法。</td>
+            <td data-label="我们交付什么">灵知从手账提取她用过的办法，按场景列出，点一下就能保存。</td>
+            <td data-label="用户可能的体感" class="we">「下回遇到，直接翻这张卡。」</td>
           </tr>
         </tbody>
       </table>
@@ -686,52 +728,53 @@
 
     <!-- WEEK 4 -->
     <div class="week" id="w4">
-      <div class="wk-head"><span class="wk-badge">第 4 周 · D22–D28</span><h3>看见变化，先在营里试一次离营后的安排</h3></div>
+      <div class="wk-head"><span class="wk-badge">第 4 周 · D22–D28</span><h3>看看哪儿变了，带着办法离营</h3></div>
+      <p class="week-outcome">本周交付<b>结营报告、一对一讲解和未来一到两个月的维持计划</b>。预约、汇总和整理由团队完成，用户每天都有具体的东西可以看或用。</p>
       <table class="days">
         <colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>
         <thead><tr><th>当天核心要素</th><th>用户得到什么</th><th>我们交付什么</th><th>用户可能的体感</th></tr></thead>
         <tbody>
-          <tr>
-            <td class="dcell"><span class="dno">D22</span><b>把结营复盘约好</b></td>
-            <td data-label="用户得到什么">知道什么时候有人带自己看报告，以及适合复测的项目怎么安排。</td>
-            <td data-label="我们交付什么">运营私聊预约。营养师按入营约定确认复测项目、时间和入口。</td>
-            <td data-label="用户可能的体感" class="we">「我知道结营前要准备哪一两件事。」</td>
+          <tr id="day-22" class="review">
+            <td class="dcell"><span class="dno">D22</span><b>看看入营时，最想改的是哪件事</b><span class="kind review">复盘 · 回顾</span></td>
+            <td data-label="用户得到什么">看到最初的原话、当时定的目标，以及目前有哪些记录能对照。</td>
+            <td data-label="我们交付什么">小程序生成简短预览。运营同步约好结营沟通，必要的记录只提示一次。</td>
+            <td data-label="用户可能的体感" class="we">「我都快忘了，进来时最在意的是这件事。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D23</span><b>把最常用的一餐、一个运动时段或一个睡前做法存下来</b></td>
-            <td data-label="用户得到什么">从自己确实做过的行动里，挑两三项保存到常用页。</td>
-            <td data-label="我们交付什么">小程序列出她实际用过的选项，让她看得到场景和做法。一键保存，之后可以直接调用。</td>
-            <td data-label="用户可能的体感" class="we">「这些是我已经试过、真的会再用的。」</td>
+          <tr id="day-23" class="course">
+            <td class="dcell"><span class="dno">D23</span><b>离营前，留哪几招？</b><span class="kind course">短课</span></td>
+            <td data-label="用户得到什么">从用过的方法里留两三项，也能保存自己喜欢的一餐或一个睡前做法。</td>
+            <td data-label="我们交付什么">发短课《把这几招带回家》，再把她真的用过的选项摆出来，点一下就能收藏。</td>
+            <td data-label="用户可能的体感" class="we">「这几招是我自己试出来的。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D24</span><b>再回答一次入营时的问题</b></td>
-            <td data-label="用户得到什么">看到当时最想改变的事，现在感受如何，哪些具体变化是自己在意的。</td>
-            <td data-label="我们交付什么">发与入营可对照的短问答，并按约定收取适用指标。</td>
-            <td data-label="用户可能的体感" class="we">「原来我自己最在意的是这点变化。」</td>
+          <tr id="day-24" class="review">
+            <td class="dcell"><span class="dno">D24</span><b>同一个问题，现在怎么答？</b><span class="kind review">复盘 · 回顾</span></td>
+            <td data-label="用户得到什么">对照自己入营和现在的感受，也能补一句手账里没写过的变化。</td>
+            <td data-label="我们交付什么">用入营时同样的问法，回看她关心的体感和可比记录。</td>
+            <td data-label="用户可能的体感" class="we">「放一起看，我才想起来以前是什么样。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D25</span><b>把下周最难过的一天提前演一遍</b></td>
-            <td data-label="用户得到什么">比如她下周三要加班，就提前拿到那天怎么吃、在哪个空档动、晚到家怎么收尾的安排。</td>
-            <td data-label="我们交付什么">让她发一个真实日程，用已有方案做出那一天。如果类似情况明天就有，可以在营内先试一次，再根据她的反馈修订离营版。</td>
-            <td data-label="用户可能的体感" class="we">「下周最容易乱的那天，我已经提前想好了。」</td>
+          <tr id="day-25" class="inter">
+            <td class="dcell"><span class="dno">D25</span><b>给离营后的忙碌日留个版本</b><span class="kind inter">小互动 · 场景</span></td>
+            <td data-label="用户得到什么">选「加班」「聚餐」「出差」等一个常遇到的场景，看到离营后可以怎样安排。</td>
+            <td data-label="我们交付什么">用她已经试过的办法生成当天的饮食、运动和作息安排。需要补信息时只问与这个场景有关的内容。</td>
+            <td data-label="用户可能的体感" class="we">「下周一忙起来，我知道怎么接。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D26</span><b>先看到三条属于我的变化</b></td>
-            <td data-label="用户得到什么">提前看到几条和自己入营目标直接相关的发现，包括用得上的做法、本人感受到的变化，以及适合对照的数据。</td>
-            <td data-label="我们交付什么">营养师复核截至当天的记录，选出最值得讲的变化，发送给用户并请她任选一点留给结营电话聊。</td>
-            <td data-label="用户可能的体感" class="we">「有人帮我看见了我自己差点略过的进展。」</td>
+          <tr id="day-26" class="review">
+            <td class="dcell"><span class="dno">D26</span><b>提前看看我这 28 天的变化</b><span class="kind review">复盘 · 回顾</span></td>
+            <td data-label="用户得到什么">看到她实际用上的方法、自己感受到的变化，以及仍想继续观察的地方。</td>
+            <td data-label="我们交付什么">营养师校验截至当天的记录，给她一张报告预览，她可以顺手留一个想聊的问题。</td>
+            <td data-label="用户可能的体感" class="we">「有一两件事我自己还真没留意。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D27</span><b>结营营养师电话</b></td>
-            <td data-label="用户得到什么">有人把结果讲清楚，和她定下未来一到两个月的维持计划。</td>
-            <td data-label="我们交付什么">用开营目标、近期记录和 D25 的试跑来定维持计划。通话后将方案和后续入口放到个人首页。</td>
-            <td data-label="用户可能的体感" class="we">「我知道怎么把这段时间的变化留住。」</td>
+          <tr id="day-27" class="tel">
+            <td class="dcell"><span class="dno">D27</span><b>结营营养师电话</b><span class="kind tel">营养师电话</span></td>
+            <td data-label="用户得到什么">听营养师一对一讲解报告，一起定下未来一到两个月的维持计划。</td>
+            <td data-label="我们交付什么">从入营目标、行动记录和实际感受出发，和她确认离营后先做什么。</td>
+            <td data-label="用户可能的体感" class="we">「我知道接下来最值得继续的是哪几件事。」</td>
           </tr>
-          <tr>
-            <td class="dcell"><span class="dno">D28</span><b>收到我的 28 天回顾</b></td>
-            <td data-label="用户得到什么">一份可以带走的结营报告、一张个人营期地图，以及下一次打开手账时就能用的计划。</td>
-            <td data-label="我们交付什么">运营一对一确认报告送达、讲解完成和下一步已明确。把已确诊 PMOS、近期有备孕计划、也愿意了解后续的人列入<b>二期备选名单</b>，结营后由运营一对一发出邀约。</td>
-            <td data-label="用户可能的体感" class="we">「我看得见自己这 28 天怎么过来的，也知道接下来做什么。」</td>
+          <tr id="day-28" class="review">
+            <td class="dcell"><span class="dno">D28</span><b>翻完这本手账，带走自己的计划</b><span class="kind review">复盘 · 回顾</span></td>
+            <td data-label="用户得到什么">收到结营报告、个人营期地图和维持计划。可以选一张照片或一句自己的话，留在手账封底。</td>
+            <td data-label="我们交付什么">系统送达结营内容，运营确认她能找到计划。符合条件且愿意了解后续的用户，进入二期备选邀约。</td>
+            <td data-label="用户可能的体感" class="we">「这本是我的，过一阵子还能翻回来看看。」</td>
           </tr>
         </tbody>
       </table>
